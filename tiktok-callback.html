@@ -34,7 +34,11 @@
 
 <p>TikTok has sent you back with a one-time authorization code. Copy the full
 address below and paste it into the terminal where <code>npm run oauth -- tiktok</code>
-is waiting. This page does not send the code anywhere.</p>
+is waiting, or into the VocNote dashboard (<b>Settings → TikTok → Connect TikTok</b>, step 2).
+This page does not send the code anywhere.</p>
+<p lang="vi">TikTok đã đưa bạn về đây cùng một mã cấp quyền dùng một lần. Hãy sao chép toàn bộ địa chỉ
+bên dưới rồi dán vào Terminal đang chạy <code>npm run oauth -- tiktok</code>, hoặc vào trang quản trị
+VocNote (<b>Cài đặt → TikTok → Kết nối TikTok</b>, bước 2). Trang này không gửi mã đi đâu cả.</p>
 
 <p><textarea id="url" readonly rows="4" style="width:100%;font:14px monospace;padding:8px;border-radius:8px;border:1px solid #d8cbbf"></textarea></p>
 <p><button id="copy" style="font:inherit;padding:8px 16px;border-radius:10px;border:0;background:#A3441E;color:#fff;cursor:pointer">Copy address</button>
@@ -52,7 +56,7 @@ is waiting. This page does not send the code anywhere.</p>
   document.getElementById('copy').addEventListener('click', function () {
     box.select();
     (navigator.clipboard ? navigator.clipboard.writeText(box.value) : Promise.reject()).catch(function () { document.execCommand('copy'); });
-    document.getElementById('done').textContent = 'Copied';
+    document.getElementById('done').textContent = 'Copied · Đã sao chép';
   });
 </script>
 
